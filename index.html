@@ -9,10 +9,54 @@
     <link rel="stylesheet" href="./styles/globals.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/animations.css" />
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="mobile-icon" href="./images/mobile-icon.png" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header">
+      <h1 class="header__h">&lt;/html&gt;</h1>
+      <p class="header__p">закрывающий тег</p>
+    </header>
+    <main>
+      <article>
+        <h2></h2>
+        <div>
+          <span></span>
+          <img src="" alt="">
+        </div>
+        <div>
+          <p></p>
+          <button class="card__icon-button button">
+            <svg class="like-icon" width="27" height="24" aria-hidden="true">
+              <use href="./svg/heart.svg"></use>
+            </svg>
+          </button>
+          <button class="card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <button class="button" type="button" onclick="window['dialog-id'].showModal()" aria-controls="dialog-id">
+        <svg class="floppy">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <span>Сохранить на память</span>
+      </button>
+    </footer>
+    <dialog id="dialog-id" class="dialog-save">
+      <div class="dialog-content-container">
+        <svg class="floppy">
+          <use class="floppy" href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <p class="dialog-content-p">Вставьте дискету, чтобы<br> продолжить</p>
+      </div>
+      <button class="button button__next">
+        <span class="button__text">ок</span>
+      </button>
+    </dialog>
     <script src="./scripts/like.js"></script>
   </body>
 </html>

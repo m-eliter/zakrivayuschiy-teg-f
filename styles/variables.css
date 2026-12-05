@@ -1,1 +1,23 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+    /* Шрифты в проекте*/
+    --font-general-size: 18px;
+    --font-accent-size: 14px;
+    --font-general-family: "Inter-Variable", "Roboto", sans-serif;
+    --font-accent-family: "Press Start 2P", "VT323", "Silkscreen", monospace;
+    --font-general-weight-h: 785;
+    --font-general-weight-p: 400;
+    --font-accent-weight: 400;
+    
+    /* Отступы и размеры блоков */
+    --gap-general: 50px;
+    --indent-text-card: 25px;
+    --default-size-width: clamp(375px, calc(260.56px + 30.5164vw), 700px);
+    --default--border: 2px solid var(--default-color);
+    --button--height: 38px;
+
+    /* Цветовая палитра */
+    --default-color: #000000;
+}
+
