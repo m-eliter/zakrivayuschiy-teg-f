@@ -14,46 +14,49 @@
     <link rel="mobile-icon" href="./images/mobile-icon.png" />
   </head>
   <body class="page">
-    <header class="header">
+    <header class="card header">
       <h1 class="header__h">&lt;/html&gt;</h1>
       <p class="header__p">закрывающий тег</p>
     </header>
-    <main>
-      <article>
-        <h2></h2>
-        <div>
-          <span></span>
-          <img src="" alt="">
+    <main class="card card-main">
+      <article class="card-block">
+        <h2 class="card-title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="block-img">
+          <span class="image-watermark">&lt;/html&gt;</span>
+          <img src="./images/image.png" alt="Машина с ярко неоновым фоном, дом на колесах" class="image-car">
         </div>
-        <div>
-          <p></p>
-          <button class="card__icon-button button">
+        <div class="card-content-block">
+          <p>Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+          <p>Место для ваших воспоминаний о начале обучения.</p>
+          <div class="card__icon-button-container">
+            <button class="card__icon-button">
             <svg class="like-icon" width="27" height="24" aria-hidden="true">
               <use href="./svg/heart.svg"></use>
             </svg>
-          </button>
-          <button class="card__like-button">
-            <span class="button__text">Like</span>
-          </button>
+            </button>
+            <button class="card__like-button button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
         </div>
       </article>
     </main>
-    <footer>
-      <button class="button" type="button" onclick="window['dialog-id'].showModal()" aria-controls="dialog-id">
-        <svg class="floppy">
+    <footer class="footer">
+      <button class="button button-footer" type="button" onclick="window['dialog-id'].showModal()" aria-controls="dialog-id">
+        <svg class="floppy-save">
           <use href="./svg/floppy.svg#floppy"></use>
         </svg>
-        <span>Сохранить на память</span>
+        <span class="save-content button__text">Сохранить на память</span>
       </button>
     </footer>
     <dialog id="dialog-id" class="dialog-save">
       <div class="dialog-content-container">
         <svg class="floppy">
-          <use class="floppy" href="./svg/floppy.svg#floppy"></use>
+          <use href="./svg/floppy.svg#floppy"></use>
         </svg>
-        <p class="dialog-content-p">Вставьте дискету, чтобы<br> продолжить</p>
+        <p class="dialog-content-p">Вставьте дискету, чтобы продолжить</p>
       </div>
-      <button class="button button__next">
+      <button class="button button__next" onclick="window['dialog-id'].close()">
         <span class="button__text">ок</span>
       </button>
     </dialog>
