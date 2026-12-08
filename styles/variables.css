@@ -15,10 +15,11 @@
     --indent-text-card: 25px;
     --default-size-width: clamp(375px, calc(260.56px + 30.5164vw), 700px);
     --default--border: 2px solid var(--default-color);
-    --button--height: 38px;
+    --button--height: 37px;
 
     /* Цветовая палитра */
     --default-color: #000000;
     --background-color-card: #ffffff;
+    --animation-color: #ff0000;
 }
 
