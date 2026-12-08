@@ -9,11 +9,10 @@
 }
 
 @font-face {
-    display: swap;
+    font-display: swap;
     font-family: 'Press Start 2P';
     src: 
         local('Press Start 2P'),
-        url(../fonts/PressStart2P-Regular.woff) format(woff2);
+        url('../fonts/PressStart2P-Regular.woff') format(woff2);
     font-weight: 400;
-    font-style: regular;
 }

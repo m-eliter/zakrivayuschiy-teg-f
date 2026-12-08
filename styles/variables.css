@@ -18,8 +18,8 @@
     --button--height: 37px;
 
     /* Цветовая палитра */
-    --default-color: #000000;
-    --background-color-card: #ffffff;
+    --default-color: #000;
+    --background-color-card: #fff;
     --animation-color: #ff0000;
 }
 

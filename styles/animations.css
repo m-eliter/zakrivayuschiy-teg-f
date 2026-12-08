@@ -9,3 +9,37 @@
 ✦ button__text — для обозначения текстового элемента внутри кнопки
 
 */
+
+@keyframes choose {
+  from {
+    transform: translateX(0%);
+  }
+
+  to {
+    transform: translateX(50%);
+  }
+}
+
+@keyframes like-zoom {
+  0% {
+    scale: 1;
+  }
+
+  95% {
+    scale: 1.5;
+  }
+
+  100% {
+    scale: 1;
+  }
+}
+
+@keyframes like-sparks {
+  from {
+    fill: transparent;
+  }
+
+  to {
+    fill: var(--animation-color);
+  }
+}
